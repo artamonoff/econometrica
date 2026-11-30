@@ -1,5 +1,5 @@
 # Problems in Econometrics-2: Prediction for logit/probit models
-N.V. Artamonov, A.N. Lata (MGIMO MFA of Russia)
+N.V. Artamonov, A.N. Lata (MGIMO University)
 
 - [<span class="toc-section-number">1</span> Approve
   equation](#approve-equation)

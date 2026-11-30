@@ -1,5 +1,5 @@
 # Problems in Econometrics-2: Goodness of fit and model comparison
-N.V. Artamonov, A.N. Lata (MGIMO MFA of Russia)
+N.V. Artamonov, A.N. Lata (MGIMO University)
 
 - [<span class="toc-section-number">1</span> Goodness of
   fit](#goodness-of-fit)

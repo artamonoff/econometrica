@@ -1,5 +1,5 @@
 # Problems in Econometrics-2: Marginal effects
-N.V. Artamonov, A.N. Lata (MGIMO MFA of Russia)
+N.V. Artamonov, A.N. Lata (MGIMO University)
 
 - [<span class="toc-section-number">1</span> Marginal
   values/effects](#marginal-valueseffects)

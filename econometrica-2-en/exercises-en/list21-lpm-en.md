@@ -1,5 +1,5 @@
 # Problems in Econometrics-2: LPM model
-N.V. Artamonov, A.N. Lata (MGIMO MFA of Russia)
+N.V. Artamonov, A.N. Lata (MGIMO University)
 
 - [<span class="toc-section-number">1</span> Model
   specification](#model-specification)
@@ -348,7 +348,7 @@ statistic, its P-value, the critical value, and draw a conclusion.
 
 Answer:
 
-| Statistic | P-value | Critical | Regression    |
+| Statistic | P-value | Critical | Regression is |
 |----------:|--------:|---------:|:--------------|
 |     1.677 |   0.153 |    1.948 | insignificant |
 
@@ -362,9 +362,9 @@ statistic, its P-value, the critical value, and draw a conclusion.
 
 Answer:
 
-| Statistic | P-value | Critical | Regression  |
-|----------:|--------:|---------:|:------------|
-|     8.188 |       0 |    2.376 | significant |
+| Statistic | P-value | Critical | Regression is |
+|----------:|--------:|---------:|:--------------|
+|     8.188 |       0 |    2.376 | significant   |
 
 ### Approve equation No. 3
 
@@ -376,7 +376,7 @@ to 3 decimal places**
 
 Answer:
 
-| Statistic | P-value | Critical | Regression    |
+| Statistic | P-value | Critical | Regression is |
 |----------:|--------:|---------:|:--------------|
 |     3.724 |   0.011 |    3.792 | insignificant |
 
@@ -390,9 +390,9 @@ conclusion. **Round your answer to 3 decimal places**
 
 Answer:
 
-| Statistic | P-value | Critical | Regression  |
-|----------:|--------:|---------:|:------------|
-|    14.239 |       0 |    2.615 | significant |
+| Statistic | P-value | Critical | Regression is |
+|----------:|--------:|---------:|:--------------|
+|    14.239 |       0 |    2.615 | significant   |
 
 ## F-test: Joint significance
 

@@ -1,5 +1,5 @@
 # Problems in Econometrics-2: logit/probit models
-N.V. Artamonov, A.N. Lata (MGIMO MFA of Russia)
+N.V. Artamonov, A.N. Lata (MGIMO University)
 
 - [<span class="toc-section-number">1</span> Model
   specification](#model-specification)
@@ -29,8 +29,9 @@ N.V. Artamonov, A.N. Lata (MGIMO MFA of Russia)
     No. 2 (probit)](#labour-force-equation-no-2-probit-1)
   - [<span class="toc-section-number">3.5</span> Swiss labour force
     equation No. 1 (logit)](#swiss-labour-force-equation-no-1-logit-1)
-- [<span class="toc-section-number">4</span> LR test: significance of
-  the regression](#lr-test-significance-of-the-regression)
+- [<span class="toc-section-number">4</span> LR test: overall
+  significance of the
+  regression](#lr-test-overall-significance-of-the-regression)
   - [<span class="toc-section-number">4.1</span> Approve equation
     No. 1](#approve-equation-no-1)
   - [<span class="toc-section-number">4.2</span> Approve equation
@@ -401,7 +402,7 @@ Answer:
 
 Critical value: 1.645
 
-## LR test: significance of the regression
+## LR test: overall significance of the regression
 
 We test the hypothesis
 
@@ -430,7 +431,7 @@ Which coefficients are significant?
 
 Answer:
 
-| Statistic | P-value | Critical | Regression      |
+| Statistic | P-value | Critical | Regression is   |
 |----------:|--------:|---------:|:----------------|
 |     8.573 |   0.127 |    9.236 | not significant |
 
@@ -458,9 +459,9 @@ coefficients are significant?
 
 Answer:
 
-| Statistic | P-value | Critical | Regression  |
-|----------:|--------:|---------:|:------------|
-|    48.496 |       0 |   16.919 | significant |
+| Statistic | P-value | Critical | Regression is |
+|----------:|--------:|---------:|:--------------|
+|    48.496 |       0 |   16.919 | significant   |
 
 | Coefficient      | Test stat | P-value | Conclusion      |
 |:-----------------|----------:|--------:|:----------------|
@@ -490,7 +491,7 @@ coefficients are significant?
 
 Answer:
 
-| Statistic | P-value | Critical | Regression      |
+| Statistic | P-value | Critical | Regression is   |
 |----------:|--------:|---------:|:----------------|
 |     0.625 |   0.891 |    7.815 | not significant |
 
@@ -516,7 +517,7 @@ coefficients are significant?
 
 Answer:
 
-| Statistic | P-value | Critical | Regression      |
+| Statistic | P-value | Critical | Regression is   |
 |----------:|--------:|---------:|:----------------|
 |    13.179 |   0.022 |   15.086 | not significant |
 
@@ -544,9 +545,9 @@ Which coefficients are significant?
 
 Answer:
 
-| Statistic | P-value | Critical | Regression  |
-|----------:|--------:|---------:|:------------|
-|      33.2 |       0 |    6.251 | significant |
+| Statistic | P-value | Critical | Regression is |
+|----------:|--------:|---------:|:--------------|
+|      33.2 |       0 |    6.251 | significant   |
 
 | Coefficient      | Test stat | P-value | Conclusion      |
 |:-----------------|----------:|--------:|:----------------|
