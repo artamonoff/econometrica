@@ -409,9 +409,9 @@ BIC и adjusted R<sup>2</sup><sub>pseudo</sub>. **Ответ округлите 
 
 Предпочтительная модель:
 
-| AIC   | BIC   | Adj McFadden |
-|:------|:------|:-------------|
-| \[0\] | \[3\] | \[2\]        |
+| AIC | BIC | Adj McFadden |
+|----:|----:|-------------:|
+|   0 |   3 |            2 |
 
 ### labour force equation (probit)
 
@@ -438,9 +438,9 @@ BIC и adjusted R<sup>2</sup><sub>pseudo</sub>. **Ответ округлите 
 
 Предпочтительная модель:
 
-| AIC   | BIC   | Adj McFadden |
-|:------|:------|:-------------|
-| \[2\] | \[3\] | \[2\]        |
+| AIC | BIC | Adj McFadden |
+|----:|----:|-------------:|
+|   2 |   3 |            2 |
 
 ### swiss labour force equation (logit)
 
@@ -467,6 +467,6 @@ BIC и adjusted R<sup>2</sup><sub>pseudo</sub>. **Ответ округлите 
 
 Предпочтительная модель:
 
-| AIC   | BIC   | Adj McFadden |
-|:------|:------|:-------------|
-| \[2\] | \[2\] | \[2\]        |
+| AIC | BIC | Adj McFadden |
+|----:|----:|-------------:|
+|   2 |   2 |            2 |

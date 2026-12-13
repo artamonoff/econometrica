@@ -412,9 +412,9 @@ Answer:
 
 Preferred model:
 
-| AIC   | BIC   | Adj McFadden |
-|:------|:------|:-------------|
-| \[0\] | \[3\] | \[2\]        |
+| AIC | BIC | Adj McFadden |
+|----:|----:|-------------:|
+|   0 |   3 |            2 |
 
 ### labour force equation (probit)
 
@@ -442,9 +442,9 @@ Answer:
 
 Preferred model:
 
-| AIC   | BIC   | Adj McFadden |
-|:------|:------|:-------------|
-| \[2\] | \[3\] | \[2\]        |
+| AIC | BIC | Adj McFadden |
+|----:|----:|-------------:|
+|   2 |   3 |            2 |
 
 ### swiss labour force equation (logit)
 
@@ -472,6 +472,6 @@ Answer:
 
 Preferred model:
 
-| AIC   | BIC   | Adj McFadden |
-|:------|:------|:-------------|
-| \[2\] | \[2\] | \[2\]        |
+| AIC | BIC | Adj McFadden |
+|----:|----:|-------------:|
+|   2 |   2 |            2 |
