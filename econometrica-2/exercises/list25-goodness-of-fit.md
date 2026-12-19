@@ -3,49 +3,39 @@
 
 - [<span class="toc-section-number">1</span> Качество
   подгонки](#качество-подгонки)
-  - [<span class="toc-section-number">1.1</span> McFadden’s
-    $R^2$](#mcfaddens-r2)
-  - [<span class="toc-section-number">1.2</span> McFadden’s Adjusted
-    $R^2$](#mcfaddens-adjusted-r2)
-  - [<span class="toc-section-number">1.3</span> Cox & Snell
-    $R^2$](#cox--snell-r2)
-  - [<span class="toc-section-number">1.4</span> Nagelkerke / Cragg &
-    Uhler $R^2$](#nagelkerke--cragg--uhler-r2)
-  - [<span class="toc-section-number">1.5</span> Efron’s
-    $R^2$](#efrons-r2)
-  - [<span class="toc-section-number">1.6</span> McKelvey & Zavoina’s
-    $R^2$](#mckelvey--zavoinas-r2)
-  - [<span class="toc-section-number">1.7</span> Approve equation №1
+  - [<span class="toc-section-number">1.1</span> Основные
+    формулы](#основные-формулы)
+  - [<span class="toc-section-number">1.2</span> Approve equation №1
     (logit)](#approve-equation-1-logit)
-  - [<span class="toc-section-number">1.8</span> Approve equation №1
+  - [<span class="toc-section-number">1.3</span> Approve equation №1
     (probit)](#approve-equation-1-probit)
-  - [<span class="toc-section-number">1.9</span> Approve equation №2
+  - [<span class="toc-section-number">1.4</span> Approve equation №2
     (logit)](#approve-equation-2-logit)
-  - [<span class="toc-section-number">1.10</span> Approve equation №2
+  - [<span class="toc-section-number">1.5</span> Approve equation №2
     (probit)](#approve-equation-2-probit)
-  - [<span class="toc-section-number">1.11</span> Approve equation №3
+  - [<span class="toc-section-number">1.6</span> Approve equation №3
     (logit)](#approve-equation-3-logit)
-  - [<span class="toc-section-number">1.12</span> Approve equation №3
+  - [<span class="toc-section-number">1.7</span> Approve equation №3
     (probit)](#approve-equation-3-probit)
-  - [<span class="toc-section-number">1.13</span> labour force equation
+  - [<span class="toc-section-number">1.8</span> labour force equation
     №1 (logit)](#labour-force-equation-1-logit)
-  - [<span class="toc-section-number">1.14</span> labour force equation
+  - [<span class="toc-section-number">1.9</span> labour force equation
     №1 (probit)](#labour-force-equation-1-probit)
-  - [<span class="toc-section-number">1.15</span> labour force equation
+  - [<span class="toc-section-number">1.10</span> labour force equation
     №2 (logit)](#labour-force-equation-2-logit)
-  - [<span class="toc-section-number">1.16</span> labour force equation
+  - [<span class="toc-section-number">1.11</span> labour force equation
     №2 (probit)](#labour-force-equation-2-probit)
-  - [<span class="toc-section-number">1.17</span> labour force equation
+  - [<span class="toc-section-number">1.12</span> labour force equation
     №3 (logit)](#labour-force-equation-3-logit)
-  - [<span class="toc-section-number">1.18</span> labour force equation
+  - [<span class="toc-section-number">1.13</span> labour force equation
     №3 (probit)](#labour-force-equation-3-probit)
-  - [<span class="toc-section-number">1.19</span> swiss labour force
+  - [<span class="toc-section-number">1.14</span> swiss labour force
     equation №1 (logit)](#swiss-labour-force-equation-1-logit)
-  - [<span class="toc-section-number">1.20</span> swiss labour force
+  - [<span class="toc-section-number">1.15</span> swiss labour force
     equation №1 (probit)](#swiss-labour-force-equation-1-probit)
-  - [<span class="toc-section-number">1.21</span> swiss labour force
+  - [<span class="toc-section-number">1.16</span> swiss labour force
     equation №2 (logit)](#swiss-labour-force-equation-2-logit)
-  - [<span class="toc-section-number">1.22</span> swiss labour force
+  - [<span class="toc-section-number">1.17</span> swiss labour force
     equation №2 (probit)](#swiss-labour-force-equation-2-probit)
 - [<span class="toc-section-number">2</span> Сравнение
   моделей](#сравнение-моделей)
@@ -58,39 +48,39 @@
 
 ## Качество подгонки
 
-### McFadden’s $R^2$
+### Основные формулы
+
+- McFadden’s $R^2$
 
 $$ 
     R^2_{pseudo}=1-\frac{\log L_{full}}{\log L_{null}}
 $$
 
-### McFadden’s Adjusted $R^2$
-
-$$ 
+- McFadden’s Adjusted $R^2$ $$ 
     R^2_{adj}=1-\frac{\log L_{full}-k-1}{\log L_{null}}
-$$
+  $$
 
-### Cox & Snell $R^2$
+- Cox & Snell $R^2$
 
 $$
     R^2_{C\& S}=1-\left(\frac{L_{null}}{L_{full}}\right)^{2/n}=1-\left(\frac{\exp(\log L_{null})}{\exp(\log L_{full})}\right)^{2/n}=
     1-\exp\left(\frac{2}{n}(\log L_{null}-\log L_{full})\right)=1-\exp\left(-\frac{LR_{overall}}{n}\right)
 $$
 
-### Nagelkerke / Cragg & Uhler $R^2$
+- Nagelkerke / Cragg & Uhler $R^2$
 
 $$
     R^2_{N,C\& U}=\frac{1-\left(\frac{L_{null}}{L_{full}}\right)^{2/n}}{1-L_{null}^{2/n}}=
     \frac{1-\exp\left(-\frac{LR}{n}\right)}{1-\exp(2\log L_{null}/n)}
 $$
 
-### Efron’s $R^2$
+- Efron’s $R^2$
 
 $$
     R^2_{Efron}=1-\frac{\sum(y_i-\hat{P}_i)^2}{\sum(y_i-\bar{y})^2}=1-\frac{\sum(y_i-\hat{P}_i)^2}{n Var(y)}=1-\frac{\sum(y_i-\hat{P}_i)^2}{n \bar{y}(1-\bar{y})}
 $$
 
-### McKelvey & Zavoina’s $R^2$
+- McKelvey & Zavoina’s $R^2$
 
 $$
 \begin{aligned}
