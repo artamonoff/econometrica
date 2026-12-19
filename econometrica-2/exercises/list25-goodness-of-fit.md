@@ -56,21 +56,23 @@ $$
     R^2_{pseudo}=1-\frac{\log L_{full}}{\log L_{null}}
 $$
 
-- McFadden’s Adjusted $R^2$ $$ 
+- McFadden’s Adjusted $R^2$
+
+$$ 
     R^2_{adj}=1-\frac{\log L_{full}-k-1}{\log L_{null}}
-  $$
+$$
 
 - Cox & Snell $R^2$
 
 $$
-    R^2_{C\& S}=1-\left(\frac{L_{null}}{L_{full}}\right)^{2/n}=1-\left(\frac{\exp(\log L_{null})}{\exp(\log L_{full})}\right)^{2/n}=
+    R^2_{CS}=1-\left(\frac{L_{null}}{L_{full}}\right)^{2/n}=1-\left(\frac{\exp(\log L_{null})}{\exp(\log L_{full})}\right)^{2/n}=
     1-\exp\left(\frac{2}{n}(\log L_{null}-\log L_{full})\right)=1-\exp\left(-\frac{LR_{overall}}{n}\right)
 $$
 
 - Nagelkerke / Cragg & Uhler $R^2$
 
 $$
-    R^2_{N,C\& U}=\frac{1-\left(\frac{L_{null}}{L_{full}}\right)^{2/n}}{1-L_{null}^{2/n}}=
+    R^2_{NCU}=\frac{1-\left(\frac{L_{null}}{L_{full}}\right)^{2/n}}{1-L_{null}^{2/n}}=
     \frac{1-\exp\left(-\frac{LR}{n}\right)}{1-\exp(2\log L_{null}/n)}
 $$
 
