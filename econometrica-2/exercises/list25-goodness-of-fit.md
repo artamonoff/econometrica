@@ -86,8 +86,8 @@ $$
 
 $$
 \begin{aligned}
-    R^2_{logit}&=\frac{Var(\hat{y})}{Var(\hat{y})+\pi^2/3} & R^2_{probit}&=\frac{Var(\hat{y})}{Var(\hat{y})+1} &
-    \hat{y}&=x^\top\hat{\beta}
+    &R^2_{logit}=\frac{Var(\hat{y})}{Var(\hat{y})+\pi^2/3} & &R^2_{probit}&\frac{Var(\hat{y})}{Var(\hat{y})+1} &
+    &\hat{y}=x^\top\hat{\beta}
 \end{aligned}
 $$
 
